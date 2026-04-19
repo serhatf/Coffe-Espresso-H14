@@ -1,12 +1,12 @@
 # ☕ Coffee Espresso Website
 
-Modern ve responsive bir kahve web sitesi tasarımı. Kullanıcı dostu arayüzü, şık tasarımı ve mobil uyumluluğu ile kahve markaları için ideal bir frontend projesidir.
+A modern and responsive coffee website design. With its user-friendly interface, stylish layout, and mobile compatibility, it is an ideal frontend project for coffee brands.
 
 ---
 
 ## 🚀 Live Demo
 
-👉 [Projeyi Görüntüle]()
+👉 https://serhatf.github.io/Coffe-Espresso-H14/
 
 
 ---
@@ -21,7 +21,7 @@ Modern ve responsive bir kahve web sitesi tasarımı. Kullanıcı dostu arayüz�
 
 ### 🏠 Home Page
 
-![Home](./images/screenshot-home.png)
+![Home](./images/Coffee-Espresso.png)
 
 ### 📋 Menu Section
 
@@ -29,7 +29,7 @@ Modern ve responsive bir kahve web sitesi tasarımı. Kullanıcı dostu arayüz�
 
 ### 📦 Products Section
 
-![Products](./images/product.pngg)
+![Products](./images/product.png)
 
 ### 📞 Contact Section
 
@@ -39,15 +39,15 @@ Modern ve responsive bir kahve web sitesi tasarımı. Kullanıcı dostu arayüz�
 
 ## ✨ Features
 
-* ⚡ Modern ve şık UI tasarımı
-* 📱 Tam responsive yapı (mobil uyumlu)
-* 🍔 Mobil menü toggle (hamburger menu)
-* 🎯 Smooth scroll navigasyon
-* 🛒 Ürün ve menü kart yapısı
-* ⭐ Rating sistemi (ikonlarla)
-* 📍 Google Maps entegrasyonu
-* 📝 Blog kart yapısı
-* 🎨 CSS hover animasyonları
+ ⚡ Modern and stylish UI design
+📱 Fully responsive layout (mobile-friendly)
+🍔 Mobile menu toggle (hamburger menu)
+🎯 Smooth scrolling navigation
+🛒 Product and menu card structure
+⭐ Rating system (with icons)
+📍 Google Maps integration
+📝 Blog card layout
+🎨 CSS hover animations
 
 ---
 
@@ -55,17 +55,17 @@ Modern ve responsive bir kahve web sitesi tasarımı. Kullanıcı dostu arayüz�
 
 * HTML5
 * CSS3
-* JavaScript (Vanilla JS)
-* Font Awesome (ikonlar)
+* JavaScript 
+* Font Awesome (icons)
 * Google Fonts
 
 ---
 
 ## 📌 Customization
 
-* Renkleri değiştirmek için `:root` içindeki CSS değişkenlerini düzenleyebilirsin
-* Menü içerikleri HTML üzerinden kolayca güncellenebilir
-* Görselleri `images` klasöründen değiştirebilirsin
+* You can modify colors via CSS variables inside :root
+* Menu content can be easily updated through HTML
+* Images can be replaced from the images folder
 
 ---
 
@@ -77,5 +77,5 @@ Modern ve responsive bir kahve web sitesi tasarımı. Kullanıcı dostu arayüz�
 
 ## 📜 License
 
-Bu proje kişisel ve eğitim amaçlı kullanılabilir.
+This project is available for personal and educational use.
 # Coffe-Espresso-H14
